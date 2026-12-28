@@ -50,6 +50,7 @@ Tech Leader de TI · Região Sul · Ambev · Formando na Estácio (2026) 🎓 ·
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| 🎛️ [**Checar GPU**](https://github.com/C4PSZERA/checar-gpu) | Automação que libera VRAM da RTX mandando os apps leves para o vídeo integrado Radeon | Python |
 | 📱 [**Inventário TI**](https://github.com/C4PSZERA/invent-rioi-ti) | App para conferência de notebooks em centros de distribuição, pensado para funcionar offline | React Native |
 | 🕵️ [**Detective Quest**](https://github.com/C4PSZERA/detective-quest) | Jogo de mistério em texto com fases de lógica e dedução | Python |
 | 🧱 [**Tetris Stack**](https://github.com/C4PSZERA/tetris_stack.py) | Lógica de empilhamento estilo Tetris rodando no terminal | Python |
